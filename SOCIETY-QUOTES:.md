@@ -15,4 +15,5 @@ SOCIETY QUOTES:
 4. ایک بہترین معاشرت وہ ہے جس میں صرف قانون کے سامنے ہم آہنگ ہو کر نہیں بلکہ اخلاقیات کے ساتھ بھی زندگی گزاری جائے۔
 
 CLICK HERE FOR MORE DETAILS;
-https://www.blogger.com/blog/post/edit/7002402570984022946/6347677125182805419
+https://www.blogger.com/blog/post/edit/7002402570984022946/6347677125182805419  CLICK FOR YOUTUBE CHANNEL;
+ https://youtu.be/r9Tojnci5rE
